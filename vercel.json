@@ -1,0 +1,13 @@
+{
+ "cleanUrls": true,
+ "rewrites": [
+  {
+   "source": "/img/:file",
+   "destination": "https://northeastdampproofers.co.uk/media/durham-plastering/:file"
+  },
+  {
+   "source": "/docs/:file",
+   "destination": "https://raw.githubusercontent.com/jeffjohnwebb280270-afk/dampcheck-scotland/claude/remote-control-3osoyx/assets/durham-plastering/:file"
+  }
+ ]
+}
