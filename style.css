@@ -86,3 +86,8 @@ footer img{height:80px;width:auto;display:block}
 .townlinks{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px}
 .townlinks a{color:#dfe4e8}
 @media (max-width:720px){.dry,.hero,.areawrap{grid-template-columns:1fr}form{grid-template-columns:1fr}nav.links{display:none}.logo img{height:76px}}
+.posts{display:grid;gap:16px}
+.posts h3 a{color:inherit;text-decoration:none}
+.posts h3 a:hover{text-decoration:underline}
+main section .wrap > h2{margin-top:28px}
+main section .wrap ul{padding-left:20px;line-height:1.6}
