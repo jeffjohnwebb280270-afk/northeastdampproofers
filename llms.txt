@@ -46,3 +46,4 @@
 ## Areas covered
 Durham City (including Gilesgate, Framwellgate Moor, Newton Hall and Belmont), Chester-le-Street, Consett, Stanley, Bishop Auckland, Spennymoor, Newton Aycliffe, Seaham, Peterlee, Ferryhill, Brandon, Sherburn.
 - [Before the plasterer arrives checklist (PDF)](https://durhamplastering.co.uk/downloads/before-the-plasterer-checklist.pdf)
+- [Plastering cost calculator](https://durhamplastering.co.uk/plastering-cost-calculator): guide prices per m² for re-skim, ceilings, Artex, re-plaster and boarding.
